@@ -2,7 +2,7 @@
 import contextlib, io, os, tempfile, unittest
 from pathlib import Path
 
-from link_skills import main, sync
+from link_skills import main, resolve_config, sync
 
 
 class LinkSkills(unittest.TestCase):
@@ -79,6 +79,17 @@ class LinkSkills(unittest.TestCase):
         self.assertTrue((self.regs[1] / 'gone').is_symlink())
         self.assertEqual(self.run_main()[0], 0)
         self.assertEqual(self.run_main('--check'), (0, 'skills: ok\n'))
+
+    def test_config_same_as_claude_registry_does_not_create_symlink_loop(self):
+        claude_dir = self.regs[0].parent / '.claude'
+        claude_skills = claude_dir / 'skills'
+        self.assertIsNone(resolve_config(str(claude_dir), claude_skills))
+        self.assertIsNone(resolve_config(str(claude_dir) + '/', claude_skills))
+        sync(self.lib, self.regs, self.regs[0], apply=True)
+        for name in ('alpha', 'beta'):
+            self.assertEqual(os.readlink(self.regs[0] / name), str(self.lib / name))
+            self.assertTrue((self.regs[0] / name / 'SKILL.md').is_file())
+        self.assertEqual(sync(self.lib, self.regs, self.regs[0], apply=False), [])
 
 
 if __name__ == '__main__':

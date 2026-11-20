@@ -15,7 +15,17 @@ from pathlib import Path
 HOME = Path.home()
 LIBRARY = Path(__file__).resolve().parents[1]
 REGISTRIES = (HOME / '.claude/skills', HOME / '.agents/skills', HOME / '.codex/skills')  # the first is Claude Code's
-CONFIG = Path(os.environ['CLAUDE_CONFIG_DIR']) / 'skills' if os.environ.get('CLAUDE_CONFIG_DIR') else None  # Claude Code's account dir when it is not ~/.claude
+
+
+def resolve_config(env_dir, claude_registry):
+    """Return $CLAUDE_CONFIG_DIR/skills only when it is a different folder from claude_registry."""
+    if not env_dir:
+        return None
+    candidate = Path(env_dir).expanduser() / 'skills'
+    return None if candidate.resolve() == claude_registry.resolve() else candidate
+
+
+CONFIG = resolve_config(os.environ.get('CLAUDE_CONFIG_DIR'), REGISTRIES[0])  # Claude Code's account dir when it is not ~/.claude
 NOT_SKILLS = {'dev', 'scripts'}
 ELPIS_OWNED = {'synced'}  # Elpis recreates this in the registries; it is not a skill
 
@@ -40,6 +50,8 @@ def sync(lib, registries, config, apply=False):
     out, skills = [], library(lib)
 
     def link(path, target):
+        if path.parent.resolve() / path.name == target.parent.resolve() / target.name:
+            return
         if path.is_symlink() and os.readlink(path) == str(target):
             return
         if path.exists() and not path.is_symlink():
@@ -68,9 +80,9 @@ def sync(lib, registries, config, apply=False):
             if entry.name not in skills and not (entry / 'SKILL.md').is_file():
                 prune(entry)
 
-    if config is None:
-        return out
     claude = registries[0]
+    if config is None or config.resolve() == claude.resolve():
+        return out
     names = {entry.name for entry in entries(claude) if entry.name not in ELPIS_OWNED}
     for name in sorted(names):
         link(config / name, claude / name)
