@@ -1,0 +1,1037 @@
+study,model,program,repetition,token_limit,without_correct,with_correct,without_valid,with_valid,without_truncated,with_truncated
+original,Gemini 3.1 Flash Lite Preview,bitcount,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bitcount,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,bucketsort,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bucketsort,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,find_first_in_sorted,1,1024,1,0,1,1,0,0
+original,GPT OSS 120B,find_first_in_sorted,1,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,find_in_sorted,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_in_sorted,1,1024,0,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,flatten,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,flatten,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,gcd,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,gcd,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,get_factors,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,get_factors,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,hanoi,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,hanoi,1,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,is_valid_parenthesization,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,is_valid_parenthesization,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,kheapsort,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,kheapsort,1,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,knapsack,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,knapsack,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,kth,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,kth,1,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,lcs_length,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,lcs_length,1,1024,1,0,1,0,0,0
+original,Gemini 3.1 Flash Lite Preview,levenshtein,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,levenshtein,1,1024,1,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,lis,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,lis,1,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,longest_common_subsequence,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,longest_common_subsequence,1,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,max_sublist_sum,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,max_sublist_sum,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,mergesort,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,mergesort,1,1024,1,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,next_palindrome,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_palindrome,1,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,next_permutation,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_permutation,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,pascal,1,1024,1,0,1,1,0,0
+original,GPT OSS 120B,pascal,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,possible_change,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,possible_change,1,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,quicksort,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,quicksort,1,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,rpn_eval,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,rpn_eval,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sieve,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,sieve,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sqrt,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,sqrt,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,subsequences,1,1024,1,1,1,1,0,0
+original,GPT OSS 120B,subsequences,1,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,to_base,1,1024,0,0,1,1,0,0
+original,GPT OSS 120B,to_base,1,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,bitcount,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bitcount,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,bucketsort,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bucketsort,2,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,find_first_in_sorted,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_first_in_sorted,2,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,find_in_sorted,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_in_sorted,2,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,flatten,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,flatten,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,gcd,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,gcd,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,get_factors,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,get_factors,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,hanoi,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,hanoi,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,is_valid_parenthesization,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,is_valid_parenthesization,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,kheapsort,2,1024,0,1,1,1,0,0
+original,GPT OSS 120B,kheapsort,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,knapsack,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,knapsack,2,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,kth,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,kth,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,lcs_length,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,lcs_length,2,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,levenshtein,2,1024,0,1,1,1,0,0
+original,GPT OSS 120B,levenshtein,2,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,lis,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,lis,2,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,longest_common_subsequence,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,longest_common_subsequence,2,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,max_sublist_sum,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,max_sublist_sum,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,mergesort,2,1024,1,0,1,1,0,0
+original,GPT OSS 120B,mergesort,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,next_palindrome,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_palindrome,2,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,next_permutation,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_permutation,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,pascal,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,pascal,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,possible_change,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,possible_change,2,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,quicksort,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,quicksort,2,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,rpn_eval,2,1024,0,0,1,1,0,0
+original,GPT OSS 120B,rpn_eval,2,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,sieve,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,sieve,2,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sqrt,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,sqrt,2,1024,0,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,subsequences,2,1024,0,1,1,1,0,0
+original,GPT OSS 120B,subsequences,2,1024,0,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,to_base,2,1024,1,1,1,1,0,0
+original,GPT OSS 120B,to_base,2,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,bitcount,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bitcount,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,bucketsort,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bucketsort,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,find_first_in_sorted,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_first_in_sorted,3,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,find_in_sorted,3,1024,0,1,1,1,0,0
+original,GPT OSS 120B,find_in_sorted,3,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,flatten,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,flatten,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,gcd,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,gcd,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,get_factors,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,get_factors,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,hanoi,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,hanoi,3,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,is_valid_parenthesization,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,is_valid_parenthesization,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,kheapsort,3,1024,0,1,1,1,0,0
+original,GPT OSS 120B,kheapsort,3,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,knapsack,3,1024,0,1,1,1,0,0
+original,GPT OSS 120B,knapsack,3,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,kth,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,kth,3,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,lcs_length,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,lcs_length,3,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,levenshtein,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,levenshtein,3,1024,1,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,lis,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,lis,3,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,longest_common_subsequence,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,longest_common_subsequence,3,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,max_sublist_sum,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,max_sublist_sum,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,mergesort,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,mergesort,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,next_palindrome,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_palindrome,3,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,next_permutation,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_permutation,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,pascal,3,1024,1,0,1,1,0,0
+original,GPT OSS 120B,pascal,3,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,possible_change,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,possible_change,3,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,quicksort,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,quicksort,3,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,rpn_eval,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,rpn_eval,3,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,sieve,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,sieve,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sqrt,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,sqrt,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,subsequences,3,1024,0,0,1,1,0,0
+original,GPT OSS 120B,subsequences,3,1024,1,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,to_base,3,1024,1,1,1,1,0,0
+original,GPT OSS 120B,to_base,3,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,bitcount,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bitcount,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,bucketsort,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bucketsort,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,find_first_in_sorted,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_first_in_sorted,4,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,find_in_sorted,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_in_sorted,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,flatten,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,flatten,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,gcd,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,gcd,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,get_factors,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,get_factors,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,hanoi,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,hanoi,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,is_valid_parenthesization,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,is_valid_parenthesization,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,kheapsort,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,kheapsort,4,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,knapsack,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,knapsack,4,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,kth,4,1024,0,1,1,1,0,0
+original,GPT OSS 120B,kth,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,lcs_length,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,lcs_length,4,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,levenshtein,4,1024,1,0,1,1,0,0
+original,GPT OSS 120B,levenshtein,4,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,lis,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,lis,4,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,longest_common_subsequence,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,longest_common_subsequence,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,max_sublist_sum,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,max_sublist_sum,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,mergesort,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,mergesort,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,next_palindrome,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_palindrome,4,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,next_permutation,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_permutation,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,pascal,4,1024,1,0,1,1,0,0
+original,GPT OSS 120B,pascal,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,possible_change,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,possible_change,4,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,quicksort,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,quicksort,4,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,rpn_eval,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,rpn_eval,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sieve,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,sieve,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sqrt,4,1024,0,0,1,1,0,0
+original,GPT OSS 120B,sqrt,4,1024,1,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,subsequences,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,subsequences,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,to_base,4,1024,1,1,1,1,0,0
+original,GPT OSS 120B,to_base,4,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,bitcount,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bitcount,5,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,bucketsort,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,bucketsort,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,find_first_in_sorted,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_first_in_sorted,5,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,find_in_sorted,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,find_in_sorted,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,flatten,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,flatten,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,gcd,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,gcd,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,get_factors,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,get_factors,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,hanoi,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,hanoi,5,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,is_valid_parenthesization,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,is_valid_parenthesization,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,kheapsort,5,1024,0,1,1,1,0,0
+original,GPT OSS 120B,kheapsort,5,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,knapsack,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,knapsack,5,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,kth,5,1024,0,1,1,1,0,0
+original,GPT OSS 120B,kth,5,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,lcs_length,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,lcs_length,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,levenshtein,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,levenshtein,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,lis,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,lis,5,1024,0,0,0,0,1,1
+original,Gemini 3.1 Flash Lite Preview,longest_common_subsequence,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,longest_common_subsequence,5,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,max_sublist_sum,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,max_sublist_sum,5,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,mergesort,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,mergesort,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,next_palindrome,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_palindrome,5,1024,1,0,1,0,0,1
+original,Gemini 3.1 Flash Lite Preview,next_permutation,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,next_permutation,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,pascal,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,pascal,5,1024,0,1,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,possible_change,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,possible_change,5,1024,0,0,0,1,1,0
+original,Gemini 3.1 Flash Lite Preview,quicksort,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,quicksort,5,1024,0,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,rpn_eval,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,rpn_eval,5,1024,1,0,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sieve,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,sieve,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,sqrt,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,sqrt,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,subsequences,5,1024,1,1,1,1,0,0
+original,GPT OSS 120B,subsequences,5,1024,1,1,1,1,0,0
+original,Gemini 3.1 Flash Lite Preview,to_base,5,1024,0,0,1,1,0,0
+original,GPT OSS 120B,to_base,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,bitcount,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bitcount,1,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,bitcount,1,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,bitcount,1,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,bitcount,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,bucketsort,1,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,bucketsort,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,bucketsort,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,bucketsort,1,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,bucketsort,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,find_first_in_sorted,1,1024,0,0,1,0,0,1
+extension,Gemini 3.6 Flash,find_first_in_sorted,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,find_first_in_sorted,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_first_in_sorted,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_first_in_sorted,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,find_in_sorted,1,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,find_in_sorted,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,find_in_sorted,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_in_sorted,1,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_in_sorted,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,flatten,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,flatten,1,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,flatten,1,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,flatten,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,flatten,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,gcd,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,gcd,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,gcd,1,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,gcd,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,gcd,1,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,get_factors,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,get_factors,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,get_factors,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,get_factors,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,get_factors,1,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,hanoi,1,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,hanoi,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,hanoi,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,hanoi,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,hanoi,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,is_valid_parenthesization,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,is_valid_parenthesization,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,is_valid_parenthesization,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,is_valid_parenthesization,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,is_valid_parenthesization,1,1024,1,0,1,1,0,0
+extension,Claude Sonnet 5,kheapsort,1,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,kheapsort,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,kheapsort,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,kheapsort,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,kheapsort,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,knapsack,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,knapsack,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,knapsack,1,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,knapsack,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,knapsack,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,kth,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,kth,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,kth,1,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,kth,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,kth,1,1024,1,0,1,1,0,0
+extension,Claude Sonnet 5,lcs_length,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lcs_length,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,lcs_length,1,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lcs_length,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,lcs_length,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,levenshtein,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,levenshtein,1,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,levenshtein,1,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,levenshtein,1,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,levenshtein,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lis,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lis,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,lis,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lis,1,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,lis,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,longest_common_subsequence,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,longest_common_subsequence,1,1024,0,0,1,1,0,0
+extension,GPT-5.4 Nano,longest_common_subsequence,1,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,longest_common_subsequence,1,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,longest_common_subsequence,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,max_sublist_sum,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,max_sublist_sum,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,max_sublist_sum,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,max_sublist_sum,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,max_sublist_sum,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,mergesort,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,mergesort,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,mergesort,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,mergesort,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,mergesort,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,next_palindrome,1,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,next_palindrome,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,next_palindrome,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_palindrome,1,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,next_palindrome,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,next_permutation,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,next_permutation,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,next_permutation,1,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,next_permutation,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_permutation,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,pascal,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,pascal,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,pascal,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,pascal,1,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,pascal,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,possible_change,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,possible_change,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,possible_change,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,possible_change,1,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,possible_change,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,quicksort,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,quicksort,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,quicksort,1,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,quicksort,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,quicksort,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,rpn_eval,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,rpn_eval,1,1024,0,0,1,0,0,1
+extension,GPT-5.4 Nano,rpn_eval,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,rpn_eval,1,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,rpn_eval,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,sieve,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,sieve,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,sieve,1,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,sieve,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,sieve,1,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,sqrt,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,sqrt,1,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,sqrt,1,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,sqrt,1,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,sqrt,1,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,subsequences,1,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,subsequences,1,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,subsequences,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,subsequences,1,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,subsequences,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,to_base,1,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,to_base,1,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,to_base,1,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,to_base,1,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,to_base,1,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,bitcount,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bitcount,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,bitcount,2,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,bitcount,2,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,bitcount,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,bucketsort,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,bucketsort,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,bucketsort,2,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,bucketsort,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,bucketsort,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,find_first_in_sorted,2,1024,0,0,0,1,1,0
+extension,Gemini 3.6 Flash,find_first_in_sorted,2,1024,0,0,1,1,0,0
+extension,GPT-5.4 Nano,find_first_in_sorted,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_first_in_sorted,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_first_in_sorted,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,find_in_sorted,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,find_in_sorted,2,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,find_in_sorted,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_in_sorted,2,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_in_sorted,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,flatten,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,flatten,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,flatten,2,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,flatten,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,flatten,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,gcd,2,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,gcd,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,gcd,2,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,gcd,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,gcd,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,get_factors,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,get_factors,2,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,get_factors,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,get_factors,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,get_factors,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,hanoi,2,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,hanoi,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,hanoi,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,hanoi,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,hanoi,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,is_valid_parenthesization,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,is_valid_parenthesization,2,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,is_valid_parenthesization,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,is_valid_parenthesization,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,is_valid_parenthesization,2,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,kheapsort,2,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,kheapsort,2,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,kheapsort,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,kheapsort,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,kheapsort,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,knapsack,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,knapsack,2,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,knapsack,2,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,knapsack,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,knapsack,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,kth,2,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,kth,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,kth,2,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,kth,2,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,kth,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lcs_length,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lcs_length,2,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,lcs_length,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lcs_length,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,lcs_length,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,levenshtein,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,levenshtein,2,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,levenshtein,2,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,levenshtein,2,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,levenshtein,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lis,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lis,2,1024,0,0,1,0,0,1
+extension,GPT-5.4 Nano,lis,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lis,2,1024,0,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,lis,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,longest_common_subsequence,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,longest_common_subsequence,2,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,longest_common_subsequence,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,longest_common_subsequence,2,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,longest_common_subsequence,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,max_sublist_sum,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,max_sublist_sum,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,max_sublist_sum,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,max_sublist_sum,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,max_sublist_sum,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,mergesort,2,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,mergesort,2,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,mergesort,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,mergesort,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,mergesort,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,next_palindrome,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,next_palindrome,2,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,next_palindrome,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_palindrome,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_palindrome,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,next_permutation,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,next_permutation,2,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,next_permutation,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_permutation,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_permutation,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,pascal,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,pascal,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,pascal,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,pascal,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,pascal,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,possible_change,2,1024,0,0,0,1,1,0
+extension,Gemini 3.6 Flash,possible_change,2,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,possible_change,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,possible_change,2,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,possible_change,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,quicksort,2,1024,0,1,1,1,0,0
+extension,Gemini 3.6 Flash,quicksort,2,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,quicksort,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,quicksort,2,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,quicksort,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,rpn_eval,2,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,rpn_eval,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,rpn_eval,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,rpn_eval,2,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,rpn_eval,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,sieve,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,sieve,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,sieve,2,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,sieve,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,sieve,2,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,sqrt,2,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,sqrt,2,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,sqrt,2,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,sqrt,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,sqrt,2,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,subsequences,2,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,subsequences,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,subsequences,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,subsequences,2,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,subsequences,2,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,to_base,2,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,to_base,2,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,to_base,2,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,to_base,2,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,to_base,2,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,bitcount,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bitcount,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,bitcount,3,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,bitcount,3,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,bitcount,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,bucketsort,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bucketsort,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,bucketsort,3,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,bucketsort,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,bucketsort,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,find_first_in_sorted,3,1024,0,0,1,0,0,1
+extension,Gemini 3.6 Flash,find_first_in_sorted,3,1024,1,0,1,1,0,0
+extension,GPT-5.4 Nano,find_first_in_sorted,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_first_in_sorted,3,1024,0,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_first_in_sorted,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,find_in_sorted,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,find_in_sorted,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,find_in_sorted,3,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_in_sorted,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_in_sorted,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,flatten,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,flatten,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,flatten,3,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,flatten,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,flatten,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,gcd,3,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,gcd,3,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,gcd,3,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,gcd,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,gcd,3,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,get_factors,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,get_factors,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,get_factors,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,get_factors,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,get_factors,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,hanoi,3,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,hanoi,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,hanoi,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,hanoi,3,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,hanoi,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,is_valid_parenthesization,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,is_valid_parenthesization,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,is_valid_parenthesization,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,is_valid_parenthesization,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,is_valid_parenthesization,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,kheapsort,3,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,kheapsort,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,kheapsort,3,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,kheapsort,3,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,kheapsort,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,knapsack,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,knapsack,3,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,knapsack,3,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,knapsack,3,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,knapsack,3,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,kth,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,kth,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,kth,3,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,kth,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,kth,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lcs_length,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lcs_length,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,lcs_length,3,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,lcs_length,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,lcs_length,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,levenshtein,3,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,levenshtein,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,levenshtein,3,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,levenshtein,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,levenshtein,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lis,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lis,3,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,lis,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lis,3,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,lis,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,longest_common_subsequence,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,longest_common_subsequence,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,longest_common_subsequence,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,longest_common_subsequence,3,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,longest_common_subsequence,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,max_sublist_sum,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,max_sublist_sum,3,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,max_sublist_sum,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,max_sublist_sum,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,max_sublist_sum,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,mergesort,3,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,mergesort,3,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,mergesort,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,mergesort,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,mergesort,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,next_palindrome,3,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,next_palindrome,3,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,next_palindrome,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_palindrome,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_palindrome,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,next_permutation,3,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,next_permutation,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,next_permutation,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_permutation,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_permutation,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,pascal,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,pascal,3,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,pascal,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,pascal,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,pascal,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,possible_change,3,1024,0,0,0,1,1,0
+extension,Gemini 3.6 Flash,possible_change,3,1024,0,0,1,0,0,1
+extension,GPT-5.4 Nano,possible_change,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,possible_change,3,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,possible_change,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,quicksort,3,1024,0,0,0,1,1,0
+extension,Gemini 3.6 Flash,quicksort,3,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,quicksort,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,quicksort,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,quicksort,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,rpn_eval,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,rpn_eval,3,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,rpn_eval,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,rpn_eval,3,1024,0,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,rpn_eval,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,sieve,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,sieve,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,sieve,3,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,sieve,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,sieve,3,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,sqrt,3,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,sqrt,3,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,sqrt,3,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,sqrt,3,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,sqrt,3,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,subsequences,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,subsequences,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,subsequences,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,subsequences,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,subsequences,3,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,to_base,3,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,to_base,3,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,to_base,3,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,to_base,3,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,to_base,3,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,bitcount,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bitcount,4,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,bitcount,4,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,bitcount,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,bitcount,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,bucketsort,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bucketsort,4,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,bucketsort,4,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,bucketsort,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,bucketsort,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,find_first_in_sorted,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,find_first_in_sorted,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,find_first_in_sorted,4,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,find_first_in_sorted,4,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_first_in_sorted,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,find_in_sorted,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,find_in_sorted,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,find_in_sorted,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_in_sorted,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_in_sorted,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,flatten,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,flatten,4,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,flatten,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,flatten,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,flatten,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,gcd,4,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,gcd,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,gcd,4,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,gcd,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,gcd,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,get_factors,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,get_factors,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,get_factors,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,get_factors,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,get_factors,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,hanoi,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,hanoi,4,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,hanoi,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,hanoi,4,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,hanoi,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,is_valid_parenthesization,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,is_valid_parenthesization,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,is_valid_parenthesization,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,is_valid_parenthesization,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,is_valid_parenthesization,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,kheapsort,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,kheapsort,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,kheapsort,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,kheapsort,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,kheapsort,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,knapsack,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,knapsack,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,knapsack,4,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,knapsack,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,knapsack,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,kth,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,kth,4,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,kth,4,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,kth,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,kth,4,1024,1,0,1,1,0,0
+extension,Claude Sonnet 5,lcs_length,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lcs_length,4,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,lcs_length,4,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,lcs_length,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,lcs_length,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,levenshtein,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,levenshtein,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,levenshtein,4,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,levenshtein,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,levenshtein,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lis,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lis,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,lis,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lis,4,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,lis,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,longest_common_subsequence,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,longest_common_subsequence,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,longest_common_subsequence,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,longest_common_subsequence,4,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,longest_common_subsequence,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,max_sublist_sum,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,max_sublist_sum,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,max_sublist_sum,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,max_sublist_sum,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,max_sublist_sum,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,mergesort,4,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,mergesort,4,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,mergesort,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,mergesort,4,1024,0,1,0,1,1,0
+extension,Gemini 3.5 Flash Lite,mergesort,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,next_palindrome,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,next_palindrome,4,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,next_palindrome,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_palindrome,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_palindrome,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,next_permutation,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,next_permutation,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,next_permutation,4,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,next_permutation,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_permutation,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,pascal,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,pascal,4,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,pascal,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,pascal,4,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,pascal,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,possible_change,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,possible_change,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,possible_change,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,possible_change,4,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,possible_change,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,quicksort,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,quicksort,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,quicksort,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,quicksort,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,quicksort,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,rpn_eval,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,rpn_eval,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,rpn_eval,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,rpn_eval,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,rpn_eval,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,sieve,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,sieve,4,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,sieve,4,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,sieve,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,sieve,4,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,sqrt,4,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,sqrt,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,sqrt,4,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,sqrt,4,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,sqrt,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,subsequences,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,subsequences,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,subsequences,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,subsequences,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,subsequences,4,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,to_base,4,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,to_base,4,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,to_base,4,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,to_base,4,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,to_base,4,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,bitcount,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bitcount,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,bitcount,5,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,bitcount,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,bitcount,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,bucketsort,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,bucketsort,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,bucketsort,5,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,bucketsort,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,bucketsort,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,find_first_in_sorted,5,1024,0,0,1,1,0,0
+extension,Gemini 3.6 Flash,find_first_in_sorted,5,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,find_first_in_sorted,5,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_first_in_sorted,5,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_first_in_sorted,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,find_in_sorted,5,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,find_in_sorted,5,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,find_in_sorted,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,find_in_sorted,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,find_in_sorted,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,flatten,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,flatten,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,flatten,5,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,flatten,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,flatten,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,gcd,5,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,gcd,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,gcd,5,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,gcd,5,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,gcd,5,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,get_factors,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,get_factors,5,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,get_factors,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,get_factors,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,get_factors,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,hanoi,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,hanoi,5,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,hanoi,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,hanoi,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,hanoi,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,is_valid_parenthesization,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,is_valid_parenthesization,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,is_valid_parenthesization,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,is_valid_parenthesization,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,is_valid_parenthesization,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,kheapsort,5,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,kheapsort,5,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,kheapsort,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,kheapsort,5,1024,0,0,0,1,1,0
+extension,Gemini 3.5 Flash Lite,kheapsort,5,1024,1,0,1,1,0,0
+extension,Claude Sonnet 5,knapsack,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,knapsack,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,knapsack,5,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,knapsack,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,knapsack,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,kth,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,kth,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,kth,5,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,kth,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,kth,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lcs_length,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lcs_length,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,lcs_length,5,1024,1,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lcs_length,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,lcs_length,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,levenshtein,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,levenshtein,5,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,levenshtein,5,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,levenshtein,5,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,levenshtein,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,lis,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,lis,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,lis,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,lis,5,1024,1,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,lis,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,longest_common_subsequence,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,longest_common_subsequence,5,1024,0,0,0,1,1,0
+extension,GPT-5.4 Nano,longest_common_subsequence,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,longest_common_subsequence,5,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,longest_common_subsequence,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,max_sublist_sum,5,1024,1,0,1,0,0,1
+extension,Gemini 3.6 Flash,max_sublist_sum,5,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,max_sublist_sum,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,max_sublist_sum,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,max_sublist_sum,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,mergesort,5,1024,0,1,0,1,1,0
+extension,Gemini 3.6 Flash,mergesort,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,mergesort,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,mergesort,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,mergesort,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,next_palindrome,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,next_palindrome,5,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,next_palindrome,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_palindrome,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,next_palindrome,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,next_permutation,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,next_permutation,5,1024,0,0,0,0,1,1
+extension,GPT-5.4 Nano,next_permutation,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,next_permutation,5,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,next_permutation,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,pascal,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,pascal,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,pascal,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,pascal,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,pascal,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,possible_change,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,possible_change,5,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,possible_change,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,possible_change,5,1024,0,0,1,1,0,0
+extension,Gemini 3.5 Flash Lite,possible_change,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,quicksort,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,quicksort,5,1024,1,0,1,0,0,0
+extension,GPT-5.4 Nano,quicksort,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,quicksort,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,quicksort,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,rpn_eval,5,1024,0,1,1,1,0,0
+extension,Gemini 3.6 Flash,rpn_eval,5,1024,1,0,1,0,0,1
+extension,GPT-5.4 Nano,rpn_eval,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,rpn_eval,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,rpn_eval,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,sieve,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,sieve,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,sieve,5,1024,1,1,1,1,0,0
+extension,Gemini 3 Flash Preview,sieve,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,sieve,5,1024,1,1,1,1,0,0
+extension,Claude Sonnet 5,sqrt,5,1024,0,0,0,0,1,1
+extension,Gemini 3.6 Flash,sqrt,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,sqrt,5,1024,0,1,1,1,0,0
+extension,Gemini 3 Flash Preview,sqrt,5,1024,1,0,1,0,0,1
+extension,Gemini 3.5 Flash Lite,sqrt,5,1024,0,1,1,1,0,0
+extension,Claude Sonnet 5,subsequences,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,subsequences,5,1024,0,1,0,1,1,0
+extension,GPT-5.4 Nano,subsequences,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,subsequences,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,subsequences,5,1024,0,0,1,1,0,0
+extension,Claude Sonnet 5,to_base,5,1024,1,1,1,1,0,0
+extension,Gemini 3.6 Flash,to_base,5,1024,1,1,1,1,0,0
+extension,GPT-5.4 Nano,to_base,5,1024,0,0,1,1,0,0
+extension,Gemini 3 Flash Preview,to_base,5,1024,1,1,1,1,0,0
+extension,Gemini 3.5 Flash Lite,to_base,5,1024,0,0,1,1,0,0
+budget,Claude Sonnet 5,bitcount,1,4096,0,1,0,1,1,0
+budget,Gemini 3.6 Flash,bitcount,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,bucketsort,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,bucketsort,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,find_first_in_sorted,1,4096,0,1,1,1,0,0
+budget,Gemini 3.6 Flash,find_first_in_sorted,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,find_in_sorted,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,find_in_sorted,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,flatten,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,flatten,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,gcd,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,gcd,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,get_factors,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,get_factors,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,hanoi,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,hanoi,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,is_valid_parenthesization,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,is_valid_parenthesization,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,kheapsort,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,kheapsort,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,knapsack,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,knapsack,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,kth,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,kth,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,lcs_length,1,4096,0,1,0,1,1,0
+budget,Gemini 3.6 Flash,lcs_length,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,levenshtein,1,4096,1,0,1,0,0,1
+budget,Gemini 3.6 Flash,levenshtein,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,lis,1,4096,0,0,0,0,1,1
+budget,Gemini 3.6 Flash,lis,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,longest_common_subsequence,1,4096,0,0,0,0,1,1
+budget,Gemini 3.6 Flash,longest_common_subsequence,1,4096,0,1,0,1,1,0
+budget,Claude Sonnet 5,max_sublist_sum,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,max_sublist_sum,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,mergesort,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,mergesort,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,next_palindrome,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,next_palindrome,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,next_permutation,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,next_permutation,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,pascal,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,pascal,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,possible_change,1,4096,1,0,1,0,0,1
+budget,Gemini 3.6 Flash,possible_change,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,quicksort,1,4096,1,0,1,1,0,0
+budget,Gemini 3.6 Flash,quicksort,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,rpn_eval,1,4096,0,1,1,1,0,0
+budget,Gemini 3.6 Flash,rpn_eval,1,4096,1,0,1,1,0,0
+budget,Claude Sonnet 5,sieve,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,sieve,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,sqrt,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,sqrt,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,subsequences,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,subsequences,1,4096,1,1,1,1,0,0
+budget,Claude Sonnet 5,to_base,1,4096,1,1,1,1,0,0
+budget,Gemini 3.6 Flash,to_base,1,4096,1,1,1,1,0,0

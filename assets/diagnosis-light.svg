@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="428" viewBox="0 0 800 428"><title>Does a debugging skill help models find bugs?</title><rect width="800" height="428" rx="14" fill="#f7f9fa"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="26" y="38" text-anchor="start" font-size="23" fill="#132d3c" font-weight="700">Does a debugging skill help models find bugs?</text>
+<text x="26" y="67" text-anchor="start" font-size="17" fill="#455969" font-weight="400">Change in correct diagnoses with the skill, in percentage points</text>
+<text x="308" y="102" text-anchor="middle" font-size="14" fill="#455969" font-weight="400">-20</text>
+<path d="M308 112L308 367" stroke="#d5dfe3" stroke-width="1"/>
+<text x="398" y="102" text-anchor="middle" font-size="14" fill="#455969" font-weight="400">-10</text>
+<path d="M398 112L398 367" stroke="#d5dfe3" stroke-width="1"/>
+<text x="488" y="102" text-anchor="middle" font-size="14" fill="#455969" font-weight="400">0</text>
+<path d="M488 112L488 367" stroke="#455969" stroke-width="1.4"/>
+<text x="578" y="102" text-anchor="middle" font-size="14" fill="#455969" font-weight="400">+10</text>
+<path d="M578 112L578 367" stroke="#d5dfe3" stroke-width="1"/>
+<text x="668" y="102" text-anchor="middle" font-size="14" fill="#455969" font-weight="400">+20</text>
+<path d="M668 112L668 367" stroke="#d5dfe3" stroke-width="1"/>
+<text x="25" y="137" text-anchor="start" font-size="16" fill="#132d3c" font-weight="400">Gemini 3.1 Flash Lite Preview</text>
+<path d="M443.0 132L571.7 132" stroke="#007368" stroke-width="3"/>
+<path d="M443.0 126L443.0 138" stroke="#007368" stroke-width="2"/>
+<path d="M571.7 126L571.7 138" stroke="#007368" stroke-width="2"/>
+<circle cx="506.9" cy="132" r="6" fill="#007368"/>
+<text x="771" y="137" text-anchor="end" font-size="17" fill="#007368" font-weight="700">+2.1</text>
+<text x="25" y="172" text-anchor="start" font-size="16" fill="#132d3c" font-weight="400">GPT OSS 120B</text>
+<path d="M449.3 167L584.3 167" stroke="#007368" stroke-width="3"/>
+<path d="M449.3 161L449.3 173" stroke="#007368" stroke-width="2"/>
+<path d="M584.3 161L584.3 173" stroke="#007368" stroke-width="2"/>
+<circle cx="520.4" cy="167" r="6" fill="#007368"/>
+<text x="771" y="172" text-anchor="end" font-size="17" fill="#007368" font-weight="700">+3.6</text>
+<path d="M24 185L775 185" stroke="#d5dfe3" stroke-width="1"/>
+<text x="25" y="213" text-anchor="start" font-size="16" fill="#132d3c" font-weight="400">Claude Sonnet 5</text>
+<path d="M469.1 208L616.7 208" stroke="#007368" stroke-width="3"/>
+<path d="M469.1 202L469.1 214" stroke="#007368" stroke-width="2"/>
+<path d="M616.7 202L616.7 214" stroke="#007368" stroke-width="2"/>
+<circle cx="539.3" cy="208" r="6" fill="#007368"/>
+<text x="771" y="213" text-anchor="end" font-size="17" fill="#007368" font-weight="700">+5.7</text>
+<text x="25" y="248" text-anchor="start" font-size="16" fill="#132d3c" font-weight="400">Gemini 3.6 Flash</text>
+<path d="M295.4 243L481.7 243" stroke="#af4d1f" stroke-width="3"/>
+<path d="M295.4 237L295.4 249" stroke="#af4d1f" stroke-width="2"/>
+<path d="M481.7 237L481.7 249" stroke="#af4d1f" stroke-width="2"/>
+<circle cx="391.7" cy="243" r="6" fill="#af4d1f"/>
+<text x="771" y="248" text-anchor="end" font-size="17" fill="#af4d1f" font-weight="700">-10.7</text>
+<text x="25" y="283" text-anchor="start" font-size="16" fill="#132d3c" font-weight="400">GPT-5.4 Nano</text>
+<path d="M391.7 278L526.7 278" stroke="#af4d1f" stroke-width="3"/>
+<path d="M391.7 272L391.7 284" stroke="#af4d1f" stroke-width="2"/>
+<path d="M526.7 272L526.7 284" stroke="#af4d1f" stroke-width="2"/>
+<circle cx="461.9" cy="278" r="6" fill="#af4d1f"/>
+<text x="771" y="283" text-anchor="end" font-size="17" fill="#af4d1f" font-weight="700">-2.9</text>
+<text x="25" y="318" text-anchor="start" font-size="16" fill="#132d3c" font-weight="400">Gemini 3 Flash Preview</text>
+<path d="M334.1 313L500.6 313" stroke="#af4d1f" stroke-width="3"/>
+<path d="M334.1 307L334.1 319" stroke="#af4d1f" stroke-width="2"/>
+<path d="M500.6 307L500.6 319" stroke="#af4d1f" stroke-width="2"/>
+<circle cx="416.9" cy="313" r="6" fill="#af4d1f"/>
+<text x="771" y="318" text-anchor="end" font-size="17" fill="#af4d1f" font-weight="700">-7.9</text>
+<text x="25" y="353" text-anchor="start" font-size="16" fill="#132d3c" font-weight="400">Gemini 3.5 Flash Lite</text>
+<path d="M475.4 348L629.3 348" stroke="#007368" stroke-width="3"/>
+<path d="M475.4 342L475.4 354" stroke="#007368" stroke-width="2"/>
+<path d="M629.3 342L629.3 354" stroke="#007368" stroke-width="2"/>
+<circle cx="545.6" cy="348" r="6" fill="#007368"/>
+<text x="771" y="353" text-anchor="end" font-size="17" fill="#007368" font-weight="700">+6.4</text>
+<path d="M24 375L775 375" stroke="#d5dfe3" stroke-width="1"/>
+<text x="26" y="404" text-anchor="start" font-size="16" fill="#455969" font-weight="400">Dots show the observed change. Lines show 95% intervals across 28 programs.</text>
+</g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="274" viewBox="0 0 800 274"><title>What changed with a longer answer limit?</title><rect width="800" height="274" rx="14" fill="#f7f9fa"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="26" y="38" text-anchor="start" font-size="23" fill="#132d3c" font-weight="700">What changed with a longer answer limit?</text>
+<text x="26" y="66" text-anchor="start" font-size="17" fill="#455969" font-weight="400">Correct diagnoses out of 28 on the same first set of tasks</text>
+<text x="26" y="105" text-anchor="start" font-size="15" fill="#455969" font-weight="700">Model</text>
+<text x="238" y="105" text-anchor="start" font-size="15" fill="#455969" font-weight="700">Token limit</text>
+<text x="391" y="105" text-anchor="start" font-size="15" fill="#455969" font-weight="700">Without skill</text>
+<text x="605" y="105" text-anchor="start" font-size="15" fill="#455969" font-weight="700">With skill</text>
+<path d="M24 115L773 115" stroke="#d5dfe3" stroke-width="1"/>
+<text x="26" y="154" text-anchor="start" font-size="17" fill="#132d3c" font-weight="700">Claude Sonnet 5</text>
+<text x="270" y="143" text-anchor="middle" font-size="16" fill="#132d3c" font-weight="400">1,024</text>
+<path d="M353 138L509 138" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M353 138L419.8571428571429 138" stroke="#455969" stroke-width="12"/>
+<text x="521" y="143" text-anchor="start" font-size="16" fill="#455969" font-weight="700">12</text>
+<path d="M562 138L718 138" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M562 138L623.2857142857143 138" stroke="#007368" stroke-width="12"/>
+<text x="730" y="143" text-anchor="start" font-size="16" fill="#007368" font-weight="700">11</text>
+<text x="270" y="175" text-anchor="middle" font-size="16" fill="#132d3c" font-weight="400">4,096</text>
+<path d="M353 170L509 170" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M353 170L475.57142857142856 170" stroke="#455969" stroke-width="12"/>
+<text x="521" y="175" text-anchor="start" font-size="16" fill="#455969" font-weight="700">22</text>
+<path d="M562 170L718 170" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M562 170L690.1428571428571 170" stroke="#007368" stroke-width="12"/>
+<text x="730" y="175" text-anchor="start" font-size="16" fill="#007368" font-weight="700">23</text>
+<path d="M24 189L773 189" stroke="#d5dfe3" stroke-width="1"/>
+<text x="26" y="228" text-anchor="start" font-size="17" fill="#132d3c" font-weight="700">Gemini 3.6 Flash</text>
+<text x="270" y="217" text-anchor="middle" font-size="16" fill="#132d3c" font-weight="400">1,024</text>
+<path d="M353 212L509 212" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M353 212L475.57142857142856 212" stroke="#455969" stroke-width="12"/>
+<text x="521" y="217" text-anchor="start" font-size="16" fill="#455969" font-weight="700">22</text>
+<path d="M562 212L718 212" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M562 212L651.1428571428571 212" stroke="#007368" stroke-width="12"/>
+<text x="730" y="217" text-anchor="start" font-size="16" fill="#007368" font-weight="700">16</text>
+<text x="270" y="249" text-anchor="middle" font-size="16" fill="#132d3c" font-weight="400">4,096</text>
+<path d="M353 244L509 244" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M353 244L503.42857142857144 244" stroke="#455969" stroke-width="12"/>
+<text x="521" y="249" text-anchor="start" font-size="16" fill="#455969" font-weight="700">27</text>
+<path d="M562 244L718 244" stroke="#d5dfe3" stroke-width="12"/>
+<path d="M562 244L712.4285714285714 244" stroke="#007368" stroke-width="12"/>
+<text x="730" y="249" text-anchor="start" font-size="16" fill="#007368" font-weight="700">27</text>
+</g></svg>
