@@ -1,0 +1,40 @@
+name: NVIDIA skill checks
+on:
+  push:
+    branches: [checks/nvidia-static]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Scan every public skill with SkillEvaluator 1.4.0
+        env:
+          REPORT_IMAGE: ghcr.io/nvidia/skillevaluator-tier1@sha256:8302f0d2674759782bc8f59ed78ce4a1ba3de1c4bd01e3c1c17025780f92d674
+          POLICY_SOURCE_SHA: ${{ github.sha }}
+          REPORT_COMMIT: ${{ github.sha }}
+        run: |
+          mkdir "$RUNNER_TEMP/reports"
+          docker run --rm --network none --user "$(id -u):$(id -g)" \
+            --read-only --tmpfs /tmp:rw,nosuid,noexec,size=1g \
+            --tmpfs /audit-tmp:rw,nosuid,noexec,mode=1777,size=1g -e TMPDIR=/audit-tmp \
+            --cap-drop ALL --security-opt no-new-privileges \
+            --mount "type=bind,src=$GITHUB_WORKSPACE,dst=/workspace,readonly" \
+            --mount "type=bind,src=$RUNNER_TEMP/reports,dst=/reports" \
+            -e SKILL_PATHS=. -e SCAN_MODE=all -e LLM_ENABLED=false \
+            -e MIN_SCORE=70 -e SCAN_WORKERS=4 -e SECURITY_BASELINES=false \
+            -e POLICY_SOURCE_SHA -e REPORT_IMAGE -e REPORT_COMMIT "$REPORT_IMAGE"
+      - name: Show findings and verify coverage
+        if: always()
+        run: |
+          cd "$RUNNER_TEMP/reports"
+          tee -a "$GITHUB_STEP_SUMMARY" < summary.md
+          jq '.skills' summary.json
+          test "$(jq .total summary.json)" -eq "$(find "$GITHUB_WORKSPACE" -mindepth 2 -maxdepth 2 -name SKILL.md | wc -l)"
