@@ -1,0 +1,22 @@
+name: Reproduce QuixBugs
+on:
+  push:
+    branches: [checks/diagnosis]
+    paths: [diagnosis/**, .github/workflows/diagnosis.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: jkoppel/QuixBugs
+          ref: 4257f44b0ff1181dedaedee6a447e133219fcebf
+          path: corpus
+          persist-credentials: false
+      - run: python3 -I diagnosis/replay.py
